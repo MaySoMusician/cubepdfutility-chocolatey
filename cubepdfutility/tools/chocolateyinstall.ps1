@@ -5,8 +5,8 @@ $ErrorActionPreference = 'Stop';
 
 $packageName= 'cubepdfutility'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://dl.cube-soft.jp/archive/cubepdf-utility-4.6.0.exe'
-$url64      = 'https://dl.cube-soft.jp/archive/cubepdf-utility-4.6.0-x64.exe'
+$url        = 'https://dl.cube-soft.jp/archive/cubepdf-utility-4.7.0.exe'
+$url64      = 'https://dl.cube-soft.jp/archive/cubepdf-utility-4.7.0-x64.exe'
 
 $packageArgs = @{
   packageName   = $packageName
@@ -18,9 +18,9 @@ $packageArgs = @{
   softwareName  = 'cubepdfutility*'
 
   # Checksums are calculated with the binaries downloaded from the official website, not the GitHub repository
-  checksum      = 'bc1876eb2af7c96529279a243632c2afa9f1934a6befe70e90e7ccc6a3806539'
+  checksum      = '380b867838c8f2c7e93154bf2c0724d9965ad58c588c6a8a3f86df20e7327f4f'
   checksumType  = 'sha256'
-  checksum64    = 'f27af0e48c6b6a703a0435b644b7f818a3cab2b494a6c42d8109674dcdc496d4'
+  checksum64    = '112a67fe8082d9c0cdbcc4742bae4cffa8d733be73fc73822593f2b2106f73f9'
   checksumType64= 'sha256'
 
   silentArgs   = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
